@@ -19,6 +19,21 @@ def lista_produtos():
     try:
         with open ("produtos.txt", "r", encoding="utf-8")as arquivo:
             for linha in arquivo:
-                nome, preco, categoria = linha.strip().split(",")
+                nome, preco, categoria = linha.strip().split(";")
                 print(f"produto: {nome} | preço: R${preco} | categoria: {categoria}")
-    except
+    except FileNotFoundError:
+        print("nenhum produto cadastrado ainda.")
+
+
+while True:
+    print("\n1 - cadrastrar produtos")
+    print("2 - lista produtos")
+    print("0 - sair")
+    opcao = input("ESCOLHA: ") 
+    if opcao == "1":
+        produto = cadastrar_produto()
+        salvar_produtos(produto)
+    elif opcao == "2":
+        lista_produtos()
+    elif opcao == "0":
+        break 

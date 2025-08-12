@@ -1,0 +1,6 @@
+Cacto;5555.7;fruta
+Pizza Congelada;24.99;massas
+Pao;6.99;massa
+Farofa;4.50;sereal
+Cinelo Avaiana;22.99;assesorio
+Figado;23.90 o Kg;carne
